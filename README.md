@@ -2,7 +2,7 @@
 
 A waveform oscilloscope renderer with a CRT phosphor glow, fisheye barrel distortion, inter-frame temporal smoothing, and an optional no-mid filter mode that strips the waveform down to drums and transient air only.
 
-Built as a sister project to [`PARTICLE-VISUALIZER`]([https://github.com/](https://github.com/AmoghShet/PARTICLE-VISUALIZER.git)) & [`STRING-VISUALIZER`](https://github.com/), sharing the same rendering pipeline and visual aesthetic; was used to create the music visualizer for [`Mo - You Really Think Things Change? [Official Visualizer]`](https://www.youtube.com/watch?v=wkN10XcN6KA)
+Built as a sister project to [`PARTICLE-VISUALIZER`]([https://github.com/](https://github.com/AmoghShet/PARTICLE-VISUALIZER.git)) & [`STRING-VISUALIZER`](https://github.com/AmoghShet/STRING-VISUALIZER.git), sharing the same rendering pipeline and visual aesthetic; was used to create the music visualizer for [`Mo - You Really Think Things Change? [Official Visualizer]`](https://www.youtube.com/watch?v=wkN10XcN6KA)
 
 ---
 
