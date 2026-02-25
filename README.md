@@ -219,9 +219,3 @@ Increase `--window_ms` to `80`–`120`. This shows a longer slice of audio per f
 - The fisheye remap is computed **once per render**, not per-frame, which keeps it fast at 60fps.
 - When `--no_mid` and `--no_smooth` are used together, the broad low-pass is skipped automatically to avoid destroying the high frequency band that no-mid is trying to preserve.
 - In preview mode, the output duration is enforced with an explicit `-t` flag on the FFmpeg output rather than `-shortest`, which avoids a known bug where OpenCV's `mp4v` muxer doesn't write a clean duration header.
-
----
-
-## License
-
-MIT
