@@ -1,0 +1,6 @@
+python oscilloscope_visualizer.py \
+  --input "You_Really_Think_Things_Change.wav" \
+  --output preview.mp4 \
+  --fps 60 --window_ms 45 --amplitude 0.5 --line_color 255 255 255 \
+  --fisheye_strength 0.7 --temporal_smooth 0.5 \
+  --preview
